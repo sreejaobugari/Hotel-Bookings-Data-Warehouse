@@ -1,0 +1,4 @@
+hotel_id,total_bookings,cancellations,occupied_room_nights,available_room_nights,occupancy_rate_pct,average_room_rate,cancellation_rate_pct
+H01,30,10,20,300,6.67,2800.0,33.33
+H02,30,0,60,300,20.0,2800.0,0.0
+H03,30,0,90,300,30.0,2800.0,0.0

@@ -1,0 +1,13 @@
+{
+  "source_files": {
+    "booking_site_a.csv": 30,
+    "booking_site_b.json": 30,
+    "booking_site_c.parquet": 30
+  },
+  "bronze_records": 90,
+  "silver_records": 90,
+  "invalid_records": 0,
+  "duplicates_removed": 0,
+  "gold_hotels": 3,
+  "balanced": true
+}

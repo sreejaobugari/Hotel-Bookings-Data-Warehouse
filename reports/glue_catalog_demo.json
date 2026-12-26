@@ -1,0 +1,52 @@
+{
+  "database": "hotel_dw",
+  "tables": {
+    "bronze": {
+      "location": "demo_s3\\hotel-warehouse\\bronze\\bronze.parquet",
+      "rows": 90,
+      "columns": {
+        "booking_id": "str",
+        "hotel_id": "str",
+        "room_id": "str",
+        "check_in": "str",
+        "check_out": "str",
+        "booking_date": "str",
+        "status": "str",
+        "room_rate": "int64",
+        "currency": "str",
+        "source_file": "str"
+      }
+    },
+    "silver": {
+      "location": "demo_s3\\hotel-warehouse\\silver\\silver.parquet",
+      "rows": 90,
+      "columns": {
+        "booking_id": "str",
+        "hotel_id": "str",
+        "room_id": "str",
+        "check_in": "datetime64[us]",
+        "check_out": "datetime64[us]",
+        "booking_date": "datetime64[us]",
+        "status": "str",
+        "room_rate": "int64",
+        "currency": "str",
+        "source_file": "str"
+      }
+    },
+    "gold": {
+      "location": "demo_s3\\hotel-warehouse\\gold\\gold.parquet",
+      "rows": 3,
+      "columns": {
+        "hotel_id": "str",
+        "available_room_nights": "int64",
+        "total_bookings": "int64",
+        "cancellations": "int64",
+        "occupied_room_nights": "int64",
+        "room_revenue": "int64",
+        "occupancy_rate_pct": "float64",
+        "average_room_rate": "float64",
+        "cancellation_rate_pct": "float64"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description":"Local-only IAM role simulation. Not AWS authentication or enforcement.",
+  "roles": {
+    "data_engineer": ["run_pipeline", "read_raw", "write_curated", "query_gold"],
+    "analyst": ["query_gold"],
+    "viewer": []
+  }
+}
